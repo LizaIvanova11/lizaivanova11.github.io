@@ -1,3 +1,4 @@
+
 ---
 layout: archive
 title: "CV"
@@ -7,58 +8,32 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Education
+* **PhD in Psychology**, Nottingham Trent University, 2026 – present
+  * Thesis topic: Face–voice concordance between humans and AI
+* **MRes Psychological Research Methods** (with Commendation), Nottingham Trent University, [year]
+  * Dissertation: Piloting a student-designed gamified intervention for statistics anxiety in R
+  * Supervisor: Dr Oonagh Steer
+* **[BSc Psychology]**, [University], [year]
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+## Research experience
+* **Research support**, Nottingham Trent University, 2026
+  * *"A Slippery Slope, Then This Pushed It Off The Edge": The psychological impact of the UK Supreme Court ruling on the meaning of sex in the Equality Act for trans and gender diverse people*
+I assisted in the qualitative analysis alognside the demographic analysis
+## Teaching experience
+* **Statistics workshop support**, Research Methods 2 (undergraduate), Nottingham Trent University
+  * Supported students in statistics workshops using R
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+## Writing
+* Ivanova, L. (2026). Rebranded misogyny: why the "silly little degree" joke is not funny anymore. *Raw Sheffield*.
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+## Skills
+* **Statistics and programming:** R and RStudio, including designing an interactive gamified learning tool
+* **Open science:** pre-registration, sharing code and materials on OSF, preprints, data deposit with the UK Data Service
+* **Methods:** experimental design, mixed-design evaluation, qualitative data
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## Memberships
+* ReproducibiliTea Nottingham
+* Women in Data
+* NTU Institute of Psychology research groups: Person Perception; Perception, Attention and Memory; Education, Motivation and Learning; Evolutionary Psychology; LGBT Health and Wellbeing
