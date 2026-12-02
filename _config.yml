@@ -26,22 +26,21 @@ author:
   avatar           : "IMG_2443.JPG"
   name             : "Liza"
   pronouns         : "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
+  bio              : "PhD researcher studying face–voice perception in humans and AI"
   location         : "Nottingham"
   employer         : "Nottingham Trent University"
   email            : "N1510791@my.ntu.ac.uk" 
 
-  # Academic websites
-  Orcid            : "https://orcid.org/0009-0007-5683-8266"
-  Research Gate    : "https://www.researchgate.net/profile/Liza-Ivanova-7?ev=hdr_xprf"
-  Linkedin         :  "www.linkedin.com/in/liza-ivanova-42b0851a6"
-  
-
+    # Academic websites
+  orcid            : "https://orcid.org/0009-0007-5683-8266"
+  researchgate     : "https://www.researchgate.net/profile/Liza-Ivanova-7"
+  linkedin         : "liza-ivanova-42b0851a6"
 
   # Repositories and software development
   github           : "lizaivanova11"
 
-  publication_category:
+# Publication Category - The following the list of publication categories and their headings
+publication_category:
   manuscripts:
     title: 'Journal Articles'
   preprints:
