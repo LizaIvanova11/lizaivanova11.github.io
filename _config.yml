@@ -40,6 +40,14 @@ author:
 
   # Repositories and software development
   github           : "lizaivanova11"
+
+  publication_category:
+  manuscripts:
+    title: 'Journal Articles'
+  preprints:
+    title: 'Preprints'
+  writing:
+    title: 'Other Writing'
  
 
 
