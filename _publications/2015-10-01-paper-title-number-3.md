@@ -1,14 +1,11 @@
 ---
-title: "Paper Title Number 3"
+title: "\"A slippery slope, then this pushed it off the edge\": The Psychological Impact of the UK Supreme Court ruling on the Meaning of Sex in the Equality Act for Trans and Gender Diverse People"
 collection: publications
-category: manuscripts
-permalink: /publication/2015-10-01-paper-title-number-3
-excerpt: 'This paper is about the number 3. The number 4 is left for future work.'
-date: 2015-10-01
-venue: 'Journal 1'
-slidesurl: 'https://academicpages.github.io/files/slides3.pdf'
-paperurl: 'https://academicpages.github.io/files/paper3.pdf'
-citation: 'Your Name, You. (2015). &quot;Paper Title Number 3.&quot; <i>Journal 1</i>. 1(3).'
+category: preprints
+permalink: /publication/2026-11-18-slippery-slope-preprint
+excerpt: "A mixed-methods study of how trans and gender diverse adults in the UK experienced the Supreme Court ruling, and how this related to their wellbeing."
+date: 2026-11-18
+venue: "PsyArXiv"
+paperurl: "https://doi.org/10.31234/osf.io/96n4c_v1"
+citation: 'Jones, B., Ivanova, L., Patel, S., & Cahill, L. (2026). <i>"A slippery slope, then this pushed it off the edge": The psychological impact of the UK Supreme Court ruling on the meaning of sex in the Equality Act for trans and gender diverse people</i> [Preprint]. PsyArXiv. https://doi.org/10.31234/osf.io/96n4c_v1'
 ---
-
-The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
