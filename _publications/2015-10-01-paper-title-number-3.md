@@ -13,3 +13,7 @@ citation: 'Jones, B., Ivanova, L., Patel, S., & Cahill, L. (2026). <i>"A slipper
 In 2025, the UK Supreme Court ruled on what "sex" means in the Equality Act. We wanted to understand how trans and gender diverse adults experienced this ruling and how it related to their wellbeing, so we combined in-depth interviews with a larger survey.
 
 **What was found:** Participants described the ruling as weakening their sense of being recognised, belonging and being treated as equal citizens. Many said they had become more watchful in public, changed how they present themselves, or pulled back from social situations. In the survey, people who felt more stigmatised by the ruling reported poorer mental health and more loneliness, and loneliness helped explain that link. A strong sense of community was linked to feeling less lonely. The findings suggest that policy changes like this should be monitored, and that support which builds belonging and connection is important.
+
+Code and materials are available on the OSF[https://osf.io/4jfvy]
+Pre-registration is available on the OSF [https://doi.org/10.17605/OSF.IO/GYACQ]
+[https://doi.org/10.17605/OSF.IO/25KX7]
