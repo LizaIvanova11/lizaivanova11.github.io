@@ -23,22 +23,18 @@ repository               : "lizaivanova11.lizaivanova11.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "IMG_2443.JPG"
   name             : "Liza"
   pronouns         : "she/her"  
   bio              : "Short biography for the left-hand sidebar"
   location         : "Nottingham"
   employer         : "Nottingham Trent University"
-  uri              : # URL
   email            : "N1510791@my.ntu.ac.uk" 
 
   # Academic websites
-  arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
-  orcid            : "https://orcid.org/0009-0007-5683-8266"
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : # URL
-  scopus           : # URL
+  Orcid            : "https://orcid.org/0009-0007-5683-8266"
+  Research Gate    : "https://www.researchgate.net/profile/Liza-Ivanova-7?ev=hdr_xprf"
+  Linkedin         :  "www.linkedin.com/in/liza-ivanova-42b0851a6"
   
 
 
@@ -47,11 +43,7 @@ author:
  
 
 
-
-# Publication Category - The following the list of publication categories and their headings
-publication_category:
-  manuscripts:
-    title: 'Journal Articles'    
+  
 
 
 # Site Settings
