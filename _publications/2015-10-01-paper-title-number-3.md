@@ -3,9 +3,13 @@ title: "\"A slippery slope, then this pushed it off the edge\": The Psychologica
 collection: publications
 category: preprints
 permalink: /publication/2026-11-18-slippery-slope-preprint
-excerpt: "A mixed-methods study of how trans and gender diverse adults in the UK experienced the Supreme Court ruling, and how this related to their wellbeing."
 date: 2026-11-18
 venue: "PsyArXiv"
 paperurl: "https://doi.org/10.31234/osf.io/96n4c_v1"
 citation: 'Jones, B., Ivanova, L., Patel, S., & Cahill, L. (2026). <i>"A slippery slope, then this pushed it off the edge": The psychological impact of the UK Supreme Court ruling on the meaning of sex in the Equality Act for trans and gender diverse people</i> [Preprint]. PsyArXiv. https://doi.org/10.31234/osf.io/96n4c_v1'
 ---
+## In summary
+
+In 2025, the UK Supreme Court ruled on what "sex" means in the Equality Act. We wanted to understand how trans and gender diverse adults experienced this ruling and how it related to their wellbeing, so we combined in-depth interviews with a larger survey.
+
+**What was found:** Participants described the ruling as weakening their sense of being recognised, belonging and being treated as equal citizens. Many said they had become more watchful in public, changed how they present themselves, or pulled back from social situations. In the survey, people who felt more stigmatised by the ruling reported poorer mental health and more loneliness, and loneliness helped explain that link. A strong sense of community was linked to feeling less lonely. The findings suggest that policy changes like this should be monitored, and that support which builds belonging and connection is important.
