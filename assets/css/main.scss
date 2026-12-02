@@ -36,3 +36,11 @@
     "layout/archive",
     "layout/sidebar"
 ;
+/* Crop profile photo to a square */
+.author__avatar img {
+  width: 175px;
+  height: 175px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center top;
+}
