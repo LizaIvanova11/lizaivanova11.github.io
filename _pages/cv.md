@@ -26,8 +26,11 @@ redirect_from:
 * Jones, B., **Ivanova, L.**, Patel, S., & Cahill, L. (2026). *"A slippery slope, then this pushed it off the edge": The psychological impact of the UK Supreme Court ruling on the meaning of sex in the Equality Act for trans and gender diverse people*. PsyArXiv. [https://doi.org/10.31234/osf.io/96n4c_v1](https://doi.org/10.31234/osf.io/96n4c_v1)
 
 **Other writing**
-* **Ivanova, L.** (2026). Rebranded misogyny: why the "silly little degree" joke is not funny anymore. *Raw Sheffield*.
-* **Ivanova, L.** (2026). Loved your undergrad research project? Why an MRes could be for you. *Nottingham Institute of Psychology Blog*.
+* **Ivanova, L.** (2026). Rebranded misogyny: why the "silly little degree" joke is not funny anymore. *Raw Sheffield*.[https://www.rawsheffmagazine.co.uk/articles/raw-opinion/opn02li]
+* **Ivanova, L.** (2026). Loved your undergrad research project? Why an MRes could be for you. *Nottingham Institute of Psychology Blog*.[https://ntupsychology.blog/2026/10/29/research-project-mres/]
+  
+* ## Presentations
+* **Ivanova, L.** (2025, September). *Improving the R Studio Learning Experience: Testing a Student- Designed Intervention*. BPS Celebrating Psychology in the Midlands, Nottingham, UK. Oral presentation
 
 ## Research experience
 * **Research support**, Nottingham Trent University, 2026
@@ -35,7 +38,7 @@ redirect_from:
   * Assisted with the qualitative and demographic analysis
 
 ## Teaching experience
-* **Statistics workshop support**, Research Methods 2 (undergraduate), Nottingham Trent University
+* **Statistics workshop support**, Research Methods and Statistics 2 (undergraduate), Nottingham Trent University
   * Supported students in statistics workshops using R
 
 ## Skills
