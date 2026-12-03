@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm a funded PhD researcher in the Institute of Psychology at Nottingham Trent University, studying face–voice correspondence in humans and AI and its effect on our social perceptions. My research looks at how people judge whether an unfamiliar face and voice "belong together", and how those judgements extend to AI avatars. I'm committed to open and reproducible research.
+I'm a funded PhD researcher in the Institute of Psychology at Nottingham Trent University, studying face–voice correspondence in humans and AI and how it shapes our social impressions of others. My research looks at how people judge whether an unfamiliar face and voice "belong together", and whether those judgements, and the impressions that follow, extend to AI-generated avatars. I'm committed to open and reproducible research.
 
 Before my PhD, I completed an MRes in Psychological Research Methods (with Commendation) at NTU. For my dissertation, I designed and piloted a gamified R intervention to reduce statistics anxiety, grounded in self-determination theory.
 
