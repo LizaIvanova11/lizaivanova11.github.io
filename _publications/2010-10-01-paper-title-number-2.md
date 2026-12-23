@@ -18,6 +18,12 @@ Many psychology students feel anxious about statistics, especially when they hav
 
 The tool did not reduce statistics anxiety, and question scores went down rather than up. Students liked the design, but they ran into technical problems and wanted more feedback as they went. The results suggest that things like year group and previous experience matter, and they give clear ideas for improving the tool in future versions.
 
+## Try the intervention
+
+The gamified R app is online, so you can try it yourself:
+
+**[Launch the app →](https://019cb991-1276-ff53-0942-19f777c2c41f.share.connect.posit.cloud)**
+
 ## Open science
 
 - **Data, code and materials:** [OSF project](https://osf.io/zyqkf)
