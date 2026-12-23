@@ -13,6 +13,12 @@ Before my PhD, I completed an MRes in Psychological Research Methods (with Comme
 
 In the long term, I want to build a career in research and university teaching.
 
+## News
+- **Nov 2026**: New preprint on a gamified R intervention for statistics anxiety, posted on PsyArXiv
+- **Nov 2026**: Took part in the Swansea · Delhi Dialogue, an international advanced research methods workshop run by Swansea University and IIT Delhi
+- **Nov 2026**: Co-authored preprint on the psychological impact of the UK Supreme Court ruling, posted on PsyArXiv
+- **Jun 2026**: First-author article published in *Crime Prevention and Community Safety*
+
 ## Research interests
 - Person perception and face–voice matching
 - How people perceive AI avatars
