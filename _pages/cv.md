@@ -40,7 +40,11 @@ redirect_from:
 ## Teaching experience
 * **Statistics workshop support**, Research Methods and Statistics 2 (undergraduate), Nottingham Trent University
   * Supported students in statistics workshops using R
-
+  * 
+## Training and workshops
+* **Swansea · Delhi Dialogue: "How Method Choice Determines Whether Research Travels"**, December 2026
+  * International research methods workshop hosted by i-Lab (Innovation Lab), School of Management, Swansea University, and the Department of Management Studies, IIT Delhi
+* [Certificate of Participation](/files/swansea-delhi-certificate.pdf)
 ## Skills
 * **Statistics and programming:** R, R Shiny, JAMOVI, SPSS and Gorilla
 * **Open science:** pre-registration, sharing code and materials on OSF, preprints, data deposit with the UK Data Service
